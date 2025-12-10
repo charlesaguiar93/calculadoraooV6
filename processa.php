@@ -87,7 +87,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST'){
                     break;
 
         }//finaliza switch
-        if ($oper !== null){
+        if ($error === null && $oper !== null){
         $oper->setNum1($val1);
         $oper->setNum2($val2);
         $result = $oper->calcula();
